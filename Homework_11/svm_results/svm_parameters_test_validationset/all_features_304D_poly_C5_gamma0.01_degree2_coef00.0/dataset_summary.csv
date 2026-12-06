@@ -1,0 +1,3 @@
+dataset,original_instances,uncertain_removed,invalid_removed,valid_instances,animal_instances,background_instances,uncertain_instances
+train,45907,26377,636,18894,5677,13217,0
+test,2145,0,42,2103,187,852,1064

@@ -1,0 +1,23 @@
+{
+  "kernel": "poly",
+  "C": 5,
+  "gamma": 0.01,
+  "degree": 3,
+  "coef0": 0.0,
+  "class_weight": null,
+  "dimensions": 304,
+  "feature_groups": [
+    "binary",
+    "haralick",
+    "lbp",
+    "box_counting",
+    "chain_code"
+  ],
+  "support_vectors_per_class": [
+    3608,
+    3589
+  ],
+  "intercept": -1.5626140746341834,
+  "train_csv": "/Users/yingying/Documents/02 Study/CSC 74030 - (CV) Computer Vision:Image Procssng/Homework_10/HW10 Dataset/HW10_results/train/labeled_features.csv",
+  "test_csv": "/Users/yingying/Documents/02 Study/CSC 74030 - (CV) Computer Vision:Image Procssng/Homework_10/HW10 Dataset/HW10_results/test/labeled_features.csv"
+}
